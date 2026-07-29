@@ -4,7 +4,7 @@ title: AIには任せない
 paginate: true
 ---
 
-# AIには任せない
+# 🤖 AIには任せない
 
 sya-ri
 
@@ -12,7 +12,7 @@ sya-ri
 
 ![bg right:33% w:280](https://github.com/sya-ri.png)
 
-# Souya Ichikawa (sya-ri)
+# 👋 Souya Ichikawa (sya-ri)
 
 - フルスタックエンジニア
   - YUMEMI Part of Accenture Song
@@ -23,7 +23,7 @@ sya-ri
 
 ---
 
-# AI に対して、こんなこと思いませんか？
+# 😟 AI に対して、こんなこと思いませんか？
 
 - コードレビューが大変
 - 活用する方法が分からない
@@ -35,11 +35,11 @@ sya-ri
 
 <!-- _class: lead -->
 
-# これ、実は AI より前の時代にも<br>起きていたのかもしれません
+# 🕰️ これ、実は AI より前の時代にも<br>起きていたのかもしれません
 
 ---
 
-# 良いモデルでも、プロジェクトでは新人
+# 🧑‍💻 良いモデルでも、プロジェクトでは新人
 
 - 一般的な開発経験やコード理解は高い
 - それでも、プロジェクトの経緯や前提は知らない
@@ -52,7 +52,7 @@ sya-ri
 <div class="comparison">
 <div class="comparison-column">
 
-## AI を動かす
+## 🤖 AI を動かす
 
 - コードレビューが大変
 - 活用する方法が分からない
@@ -63,7 +63,7 @@ sya-ri
 </div>
 <div class="comparison-column comparison-column-right">
 
-## チームを動かす
+## 👥 チームを動かす
 
 - 全員のコードレビューが大変
 - 力を活かす方法が分からない
@@ -116,12 +116,12 @@ li {
 
 ---
 
-# 一般論はツールに、固有ルールは人に任せていた
+# 📏 一般論はツールに、固有ルールは人に任せていた
 
 <div class="rule-split">
 <div>
 
-## 一般的なルール
+## 🌐 一般的なルール
 
 有名な Lint・静的解析でチェック
 
@@ -132,7 +132,7 @@ li {
 </div>
 <div>
 
-## プロジェクト固有のルール
+## 🏠 プロジェクト固有のルール
 
 人間がレビューを通じて学習
 
@@ -171,7 +171,7 @@ p {
 
 ---
 
-# 人間は、レビューを次の実装に活かせる
+# 🧠 人間は、レビューを次の実装に活かせる
 
 - 指摘されたことを覚える
 - 似た場面にも応用する
@@ -179,7 +179,7 @@ p {
 
 ---
 
-# AI は、レビューで得た学習を持ち越しにくい
+# 🔄 AI は、レビューで得た学習を持ち越しにくい
 
 - セッションが変わると、指摘が引き継がれない
 - モデルが変わると、振る舞いも変わる
@@ -189,7 +189,7 @@ p {
 
 ---
 
-# まず、プロジェクトのルールを言葉にする
+# 📝 まず、プロジェクトのルールを言葉にする
 
 - `AGENTS.md` / `CLAUDE.md`
 - Skills / Rules
@@ -199,7 +199,7 @@ p {
 
 ---
 
-# ただし、文章は「判断材料」
+# 📄 ただし、文章は「判断材料」
 
 - 読み落とすことがある
 - 解釈がぶれることがある
@@ -211,7 +211,7 @@ p {
 
 <!-- _class: lead -->
 
-# このままだと、AI がコードを生成するほど<br>人間のレビュー負荷が高まっていく
+# 🔍 このままだと、AI がコードを生成するほど<br>人間のレビュー負荷が高まっていく
 
 生成は速くなる。確認は人間のまま。
 
@@ -219,18 +219,18 @@ p {
 
 <!-- _class: lead -->
 
-# 人間に覚えてもらっていたルールを<br>プロジェクト自身に覚えさせる
+# 🏗️ 人間に覚えてもらっていたルールを<br>プロジェクト自身に覚えさせる
 
 ドキュメントに加えて、プロジェクト固有の Lint・テスト・CI へ
 
 ---
 
-# 検出できるルールと、判断が必要なルールを分ける
+# ⚖️ 検出は detekt、判断はコンテキストへ
 
 <div class="decision-split">
 <div>
 
-## detekt
+## ⚙️ detekt
 
 - 違反かどうかを機械的に判定
 - 実装のたびに同じ基準でチェック
@@ -238,7 +238,7 @@ p {
 </div>
 <div>
 
-## AGENTS.md / CLAUDE.md
+## 💬 AGENTS.md / CLAUDE.md
 
 - 設計の意図やトレードオフを共有
 - 判断に必要な背景を AI に渡す
@@ -278,7 +278,7 @@ p {
 
 ---
 
-# detekt のルールを、プロジェクト内に持つ
+# 🧩 detekt のルールを、プロジェクト内に持つ
 
 ```text
 libs/detekt-rules/
@@ -299,12 +299,12 @@ detektPlugins(project(":libs:detekt-rules"))
 
 ---
 
-# 例 1：N+1 のきっかけを検出する
+# 🔁 例 1：N+1 のきっかけを検出する
 
 <div class="code-compare">
 <div>
 
-## Before
+## ❌ Before
 
 ```kotlin
 keys.map { key ->
@@ -317,7 +317,7 @@ keys.map { key ->
 </div>
 <div>
 
-## After
+## ✅ After
 
 ```kotlin
 queries
@@ -358,12 +358,12 @@ pre {
 
 ---
 
-# 例 2：公開 API に KDoc を要求する
+# 📚 例 2：公開 API に KDoc を要求する
 
 <div class="code-compare">
 <div>
 
-## Before
+## ❌ Before
 
 ```kotlin
 fun normalize(
@@ -374,7 +374,7 @@ fun normalize(
 </div>
 <div>
 
-## After
+## ✅ After
 
 ```kotlin
 /** 値を正規化する。 */
@@ -416,7 +416,7 @@ pre {
 
 ---
 
-# 例 3：戻り値とメソッド名を揃える
+# 🏷️ 例 3：戻り値とメソッド名を揃える
 
 ```kotlin
 fun fetchExists(): Boolean
@@ -453,26 +453,26 @@ p {
 
 ---
 
-# ルールも、プロジェクトのコードとして育てる
+# 🌱 ルールも、プロジェクトのコードとして育てる
 
 <div class="rule-assets">
 <div>
 
-## Rule
+## 📏 Rule
 
 何を違反とするか
 
 </div>
 <div>
 
-## Test
+## 🧪 Test
 
 違反する例 / しない例
 
 </div>
 <div>
 
-## Docs
+## 📖 Docs
 
 理由と Before / After
 
@@ -508,7 +508,7 @@ h2 {
 
 ---
 
-# detekt の指摘を、AI へのフィードバックにする
+# ♻️ detekt の指摘を、AI へのフィードバックにする
 
 ```text
 AI が実装
@@ -554,14 +554,14 @@ p {
 
 <!-- _class: lead -->
 
-# 必要だったものを、実際に作った
+# 🛠️ 必要だったものを、実際に作った
 
 ---
 
 <h2 class="repo-link">
-  <a href="https://github.com/sya-ri/sqldelight-check" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/github-mark.svg" alt="GitHub">
-    sya-ri/sqldelight-check
+    <a href="https://github.com/sya-ri/sqldelight-check" target="_blank" rel="noopener noreferrer">
+      <img src="./assets/github-mark.svg" alt="GitHub">
+      sya-ri/sqldelight-check
   </a>
 </h2>
 
@@ -611,9 +611,9 @@ pre {
 ---
 
 <h2 class="repo-link">
-  <a href="https://github.com/sya-ri/sqldelight-oracle" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/github-mark.svg" alt="GitHub">
-    sya-ri/sqldelight-oracle
+    <a href="https://github.com/sya-ri/sqldelight-oracle" target="_blank" rel="noopener noreferrer">
+      <img src="./assets/github-mark.svg" alt="GitHub">
+      sya-ri/sqldelight-oracle
   </a>
 </h2>
 
@@ -649,9 +649,9 @@ li {
 ---
 
 <h2 class="repo-link">
-  <a href="https://github.com/sya-ri/fiktion" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/github-mark.svg" alt="GitHub">
-    sya-ri/fiktion
+    <a href="https://github.com/sya-ri/fiktion" target="_blank" rel="noopener noreferrer">
+      <img src="./assets/github-mark.svg" alt="GitHub">
+      sya-ri/fiktion
   </a>
 </h2>
 
@@ -764,12 +764,12 @@ li {
 
 ---
 
-# 自作するなら、まず開発支援から
+# 🛡️ 自作するなら、まず開発支援から
 
 <div class="maintenance-split">
 <div>
 
-## アプリ本体に必要
+## 🏭 アプリ本体に必要
 
 - 動作やデータに直接影響する
 - 長期的な互換性・障害対応が必要
@@ -777,7 +777,7 @@ li {
 </div>
 <div>
 
-## 開発時・テスト時だけ
+## 🧰 開発時・テスト時だけ
 
 - 問題があれば外しやすい
 - 導入する範囲を限定できる
@@ -817,7 +817,7 @@ p {
 
 ---
 
-# すべてを OSS にしなくてもいい
+# 📦 すべてを OSS にしなくてもいい
 
 OSS にすると、公開・リリース・互換性維持などの<br>
 メンテナンスコストが増える
@@ -846,12 +846,12 @@ pre {
 
 ---
 
-# まず言葉にする。機械化は、その後。
+# 🪜 まず言葉にする。機械化は、その後。
 
 <div class="review-flow">
 <div>
 
-## 1. GitHub でレビュー
+## 1. 💬 GitHub でレビュー
 
 積極的に指摘する  
 「なぜ」を言葉にする
@@ -860,7 +860,7 @@ pre {
 <div class="flow-arrow">→</div>
 <div>
 
-## 2. コンテキストに残す
+## 2. 📝 コンテキストに残す
 
 `AGENTS.md` / Rules / Skills  
 次の実装でも使える形にする
@@ -869,7 +869,7 @@ pre {
 <div class="flow-arrow">→</div>
 <div>
 
-## 3. 機械化する
+## 3. ⚙️ 機械化する
 
 コンテキストが増えてきたら  
 Lint / custom rule へ
@@ -917,7 +917,7 @@ section > p {
 
 <!-- _class: lead -->
 
-# AIには任せない
+# 🎯 AIには任せない
 
 何を正しいとするかは、人間が決める。  
 そのルールは、プロジェクトに覚えさせる。
